@@ -1,0 +1,128 @@
+{
+  "version": "knolo-receipt-bundle-v1",
+  "type": "openclaw-knolo-query-v1",
+  "pack": {
+    "byteSha256": "736a02c462a6ea8cad901a1fbe94ee14e4708d98a55836bcd9eb1690e6713c11",
+    "stateRoot": "sha256-0dd204af4d2ae21941cc820c6af9ba47fd8dcea93bcc48accc3e764d908ea6d7"
+  },
+  "principal": "box:reader",
+  "policy": {
+    "version": 1,
+    "default": "deny",
+    "rules": [
+      {
+        "effect": "allow",
+        "action": "query",
+        "principal": "box:reader",
+        "kind": "chunk"
+      },
+      {
+        "effect": "allow",
+        "action": "read",
+        "principal": "box:reader",
+        "kind": "chunk"
+      }
+    ]
+  },
+  "redacted": {
+    "caller": true
+  },
+  "receipt": {
+    "version": "openclaw-knolo-query-v1",
+    "receiptId": "qr_f773a58a44084ceba082c78f",
+    "createdAt": "2026-12-27T09:48:09.949Z",
+    "imageId": "sqlite",
+    "byteSha256": "736a02c462a6ea8cad901a1fbe94ee14e4708d98a55836bcd9eb1690e6713c11",
+    "stateRoot": "sha256-0dd204af4d2ae21941cc820c6af9ba47fd8dcea93bcc48accc3e764d908ea6d7",
+    "query": "Why did enabling foreign keys halfway through a migration leave a dangling parcel?",
+    "match": "partial",
+    "hitCount": 1,
+    "durationMs": 10,
+    "queryResult": {
+      "version": 1,
+      "stateRoot": "sha256-0dd204af4d2ae21941cc820c6af9ba47fd8dcea93bcc48accc3e764d908ea6d7",
+      "plan": {
+        "version": 1,
+        "source": "knowledge-image-v5",
+        "kind": "chunk",
+        "filters": [],
+        "search": null,
+        "limit": 1,
+        "textQuery": {
+          "mode": "partial",
+          "terms": [
+            {
+              "text": "did",
+              "phrase": false
+            },
+            {
+              "text": "enabling",
+              "phrase": false
+            },
+            {
+              "text": "foreign",
+              "phrase": false
+            },
+            {
+              "text": "keys",
+              "phrase": false
+            },
+            {
+              "text": "halfway",
+              "phrase": false
+            },
+            {
+              "text": "migration",
+              "phrase": false
+            },
+            {
+              "text": "leave",
+              "phrase": false
+            },
+            {
+              "text": "dangling",
+              "phrase": false
+            },
+            {
+              "text": "parcel?",
+              "phrase": false
+            }
+          ],
+          "rank": "relevance"
+        }
+      },
+      "planRoot": "sha256-384055eb260cdcbeb5d35698a5080852b4ca529e462738e18e4a969fb39c8bda",
+      "hits": [
+        {
+          "objectId": "sha256-23b8fe0e1b89fe2f0323cc23e281cfecd31ae954a4803c8de5dbd1d2793667b4",
+          "kind": "chunk"
+        }
+      ],
+      "resultRoot": "sha256-a9a3fa9e63fe39f0928b4f37ae376a21ff95c778d14a12bd387384ff857689b9"
+    },
+    "authorization": {
+      "version": 1,
+      "stateRoot": "sha256-0dd204af4d2ae21941cc820c6af9ba47fd8dcea93bcc48accc3e764d908ea6d7",
+      "policyRoot": "sha256-f8a22a5f1cc3700af15056343ba8372c80927fe5c618bd69a9ffeb46608df336",
+      "planRoot": "sha256-384055eb260cdcbeb5d35698a5080852b4ca529e462738e18e4a969fb39c8bda",
+      "principal": "box:reader",
+      "action": "query",
+      "decision": "allow",
+      "allowedHits": [
+        {
+          "objectId": "sha256-23b8fe0e1b89fe2f0323cc23e281cfecd31ae954a4803c8de5dbd1d2793667b4",
+          "kind": "chunk"
+        }
+      ],
+      "deniedHits": [],
+      "authorizationRoot": "sha256-674dc1782a2121fdd0a75fe31b317ad03f973f1029bde2723e4aa5cfbdd9eb9e"
+    },
+    "returned": [
+      {
+        "objectId": "sha256-23b8fe0e1b89fe2f0323cc23e281cfecd31ae954a4803c8de5dbd1d2793667b4",
+        "start": 0,
+        "end": 818
+      }
+    ]
+  }
+}

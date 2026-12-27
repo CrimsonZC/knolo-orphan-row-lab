@@ -1,0 +1,124 @@
+{
+  "version": "knolo-receipt-bundle-v1",
+  "type": "openclaw-knolo-query-v1",
+  "pack": {
+    "byteSha256": "736a02c462a6ea8cad901a1fbe94ee14e4708d98a55836bcd9eb1690e6713c11",
+    "stateRoot": "sha256-0dd204af4d2ae21941cc820c6af9ba47fd8dcea93bcc48accc3e764d908ea6d7"
+  },
+  "principal": "box:reader",
+  "policy": {
+    "version": 1,
+    "default": "deny",
+    "rules": [
+      {
+        "effect": "allow",
+        "action": "query",
+        "principal": "box:reader",
+        "kind": "chunk"
+      },
+      {
+        "effect": "allow",
+        "action": "read",
+        "principal": "box:reader",
+        "kind": "chunk"
+      }
+    ]
+  },
+  "redacted": {
+    "caller": true
+  },
+  "receipt": {
+    "version": "openclaw-knolo-query-v1",
+    "receiptId": "qr_a216b1977baf44acba29b159",
+    "createdAt": "2026-12-27T09:48:09.994Z",
+    "imageId": "sqlite",
+    "byteSha256": "736a02c462a6ea8cad901a1fbe94ee14e4708d98a55836bcd9eb1690e6713c11",
+    "stateRoot": "sha256-0dd204af4d2ae21941cc820c6af9ba47fd8dcea93bcc48accc3e764d908ea6d7",
+    "query": "How can matching table counts hide a legacy orphan after enforcement is restored?",
+    "match": "partial",
+    "hitCount": 1,
+    "durationMs": 4,
+    "queryResult": {
+      "version": 1,
+      "stateRoot": "sha256-0dd204af4d2ae21941cc820c6af9ba47fd8dcea93bcc48accc3e764d908ea6d7",
+      "plan": {
+        "version": 1,
+        "source": "knowledge-image-v5",
+        "kind": "chunk",
+        "filters": [],
+        "search": null,
+        "limit": 1,
+        "textQuery": {
+          "mode": "partial",
+          "terms": [
+            {
+              "text": "matching",
+              "phrase": false
+            },
+            {
+              "text": "table",
+              "phrase": false
+            },
+            {
+              "text": "counts",
+              "phrase": false
+            },
+            {
+              "text": "hide",
+              "phrase": false
+            },
+            {
+              "text": "legacy",
+              "phrase": false
+            },
+            {
+              "text": "orphan",
+              "phrase": false
+            },
+            {
+              "text": "enforcement",
+              "phrase": false
+            },
+            {
+              "text": "restored?",
+              "phrase": false
+            }
+          ],
+          "rank": "relevance"
+        }
+      },
+      "planRoot": "sha256-d193eac094acd01ade8862267d7bbbcebc5d30656152b1d59eeedfc236238c21",
+      "hits": [
+        {
+          "objectId": "sha256-bacb01052929bf9bd457cce5cb0ca2f8809ac16777fec909beced776b7309128",
+          "kind": "chunk"
+        }
+      ],
+      "resultRoot": "sha256-f44207eb57923818e413ab1289773dfada602ffc8447ab7b9a0116e69e2cb0c3"
+    },
+    "authorization": {
+      "version": 1,
+      "stateRoot": "sha256-0dd204af4d2ae21941cc820c6af9ba47fd8dcea93bcc48accc3e764d908ea6d7",
+      "policyRoot": "sha256-f8a22a5f1cc3700af15056343ba8372c80927fe5c618bd69a9ffeb46608df336",
+      "planRoot": "sha256-d193eac094acd01ade8862267d7bbbcebc5d30656152b1d59eeedfc236238c21",
+      "principal": "box:reader",
+      "action": "query",
+      "decision": "allow",
+      "allowedHits": [
+        {
+          "objectId": "sha256-bacb01052929bf9bd457cce5cb0ca2f8809ac16777fec909beced776b7309128",
+          "kind": "chunk"
+        }
+      ],
+      "deniedHits": [],
+      "authorizationRoot": "sha256-b11b72b2088ed161649992826745b76a973823866e0f8879f350f7a57c2fe501"
+    },
+    "returned": [
+      {
+        "objectId": "sha256-bacb01052929bf9bd457cce5cb0ca2f8809ac16777fec909beced776b7309128",
+        "start": 0,
+        "end": 891
+      }
+    ]
+  }
+}

@@ -1,0 +1,209 @@
+{
+  "pin": {
+    "sha256": "736a02c462a6ea8cad901a1fbe94ee14e4708d98a55836bcd9eb1690e6713c11",
+    "stateRoot": "sha256-0dd204af4d2ae21941cc820c6af9ba47fd8dcea93bcc48accc3e764d908ea6d7"
+  },
+  "rows": {
+    "late": {
+      "enabled": 0,
+      "atInsert": [
+        {
+          "table": "parcel",
+          "rowid": 41,
+          "parent": "batch",
+          "fkid": 0
+        }
+      ],
+      "beforeCommit": [
+        {
+          "table": "parcel",
+          "rowid": 41,
+          "parent": "batch",
+          "fkid": 0
+        }
+      ],
+      "integrity": [
+        "ok"
+      ],
+      "commit": "accepted",
+      "persisted": [
+        {
+          "table": "parcel",
+          "rowid": 41,
+          "parent": "batch",
+          "fkid": 0
+        }
+      ],
+      "parcels": 1,
+      "batches": 0
+    },
+    "deferred": {
+      "enabled": 1,
+      "atInsert": [
+        {
+          "table": "parcel",
+          "rowid": 41,
+          "parent": "batch",
+          "fkid": 0
+        }
+      ],
+      "beforeCommit": [
+        {
+          "table": "parcel",
+          "rowid": 41,
+          "parent": "batch",
+          "fkid": 0
+        }
+      ],
+      "integrity": [
+        "ok"
+      ],
+      "commit": "rejected:787",
+      "persisted": [],
+      "parcels": 0,
+      "batches": 0
+    },
+    "repaired": {
+      "enabled": 1,
+      "atInsert": [
+        {
+          "table": "parcel",
+          "rowid": 41,
+          "parent": "batch",
+          "fkid": 0
+        }
+      ],
+      "beforeCommit": [],
+      "integrity": [
+        "ok"
+      ],
+      "commit": "accepted",
+      "persisted": [],
+      "parcels": 1,
+      "batches": 1
+    },
+    "legacy": {
+      "enabled": 1,
+      "atInsert": [
+        {
+          "table": "parcel",
+          "rowid": 41,
+          "parent": "batch",
+          "fkid": 0
+        }
+      ],
+      "beforeCommit": [
+        {
+          "table": "parcel",
+          "rowid": 41,
+          "parent": "batch",
+          "fkid": 0
+        }
+      ],
+      "integrity": [
+        "ok"
+      ],
+      "commit": "accepted",
+      "persisted": [
+        {
+          "table": "parcel",
+          "rowid": 41,
+          "parent": "batch",
+          "fkid": 0
+        }
+      ],
+      "parcels": 1,
+      "batches": 1
+    }
+  },
+  "outputs": {
+    "late": {
+      "verify": {
+        "ok": true,
+        "version": "knolo-receipt-bundle-v1",
+        "type": "openclaw-knolo-query-v1",
+        "receiptId": "qr_f773a58a44084ceba082c78f",
+        "byteSha256": "736a02c462a6ea8cad901a1fbe94ee14e4708d98a55836bcd9eb1690e6713c11",
+        "stateRoot": "sha256-0dd204af4d2ae21941cc820c6af9ba47fd8dcea93bcc48accc3e764d908ea6d7",
+        "principal": "box:reader",
+        "redactedCaller": true,
+        "integrity": "record-and-replay",
+        "decision": "allow"
+      },
+      "cite": {
+        "version": "knolo-verified-answer-v1",
+        "bundleSha256": "sha256-1f5a1b5e0adbb9fc1d2efbfe18cc837761c7175cc9e9c87ab76b79ea1008e412",
+        "pack": {
+          "byteSha256": "736a02c462a6ea8cad901a1fbe94ee14e4708d98a55836bcd9eb1690e6713c11",
+          "stateRoot": "sha256-0dd204af4d2ae21941cc820c6af9ba47fd8dcea93bcc48accc3e764d908ea6d7"
+        }
+      }
+    },
+    "deferred": {
+      "verify": {
+        "ok": true,
+        "version": "knolo-receipt-bundle-v1",
+        "type": "openclaw-knolo-query-v1",
+        "receiptId": "qr_0473c104cb7540238f66109f",
+        "byteSha256": "736a02c462a6ea8cad901a1fbe94ee14e4708d98a55836bcd9eb1690e6713c11",
+        "stateRoot": "sha256-0dd204af4d2ae21941cc820c6af9ba47fd8dcea93bcc48accc3e764d908ea6d7",
+        "principal": "box:reader",
+        "redactedCaller": true,
+        "integrity": "record-and-replay",
+        "decision": "allow"
+      },
+      "cite": {
+        "version": "knolo-verified-answer-v1",
+        "bundleSha256": "sha256-bf42260a0cd20741b73d18c66469d659cc8ea009ea529ac90296f4708ce47185",
+        "pack": {
+          "byteSha256": "736a02c462a6ea8cad901a1fbe94ee14e4708d98a55836bcd9eb1690e6713c11",
+          "stateRoot": "sha256-0dd204af4d2ae21941cc820c6af9ba47fd8dcea93bcc48accc3e764d908ea6d7"
+        }
+      }
+    },
+    "repaired": {
+      "verify": {
+        "ok": true,
+        "version": "knolo-receipt-bundle-v1",
+        "type": "openclaw-knolo-query-v1",
+        "receiptId": "qr_e311bb2037aa454d91b1642c",
+        "byteSha256": "736a02c462a6ea8cad901a1fbe94ee14e4708d98a55836bcd9eb1690e6713c11",
+        "stateRoot": "sha256-0dd204af4d2ae21941cc820c6af9ba47fd8dcea93bcc48accc3e764d908ea6d7",
+        "principal": "box:reader",
+        "redactedCaller": true,
+        "integrity": "record-and-replay",
+        "decision": "allow"
+      },
+      "cite": {
+        "version": "knolo-verified-answer-v1",
+        "bundleSha256": "sha256-237ca38c1615c99f96f15daf92b3d817f9c1ade0acab94e9d9bf6cfef4277375",
+        "pack": {
+          "byteSha256": "736a02c462a6ea8cad901a1fbe94ee14e4708d98a55836bcd9eb1690e6713c11",
+          "stateRoot": "sha256-0dd204af4d2ae21941cc820c6af9ba47fd8dcea93bcc48accc3e764d908ea6d7"
+        }
+      }
+    },
+    "legacy": {
+      "verify": {
+        "ok": true,
+        "version": "knolo-receipt-bundle-v1",
+        "type": "openclaw-knolo-query-v1",
+        "receiptId": "qr_a216b1977baf44acba29b159",
+        "byteSha256": "736a02c462a6ea8cad901a1fbe94ee14e4708d98a55836bcd9eb1690e6713c11",
+        "stateRoot": "sha256-0dd204af4d2ae21941cc820c6af9ba47fd8dcea93bcc48accc3e764d908ea6d7",
+        "principal": "box:reader",
+        "redactedCaller": true,
+        "integrity": "record-and-replay",
+        "decision": "allow"
+      },
+      "cite": {
+        "version": "knolo-verified-answer-v1",
+        "bundleSha256": "sha256-647a5dd3daba8996bd2c28b5971858e09ff11603bf5c5cb6566b87c132021a60",
+        "pack": {
+          "byteSha256": "736a02c462a6ea8cad901a1fbe94ee14e4708d98a55836bcd9eb1690e6713c11",
+          "stateRoot": "sha256-0dd204af4d2ae21941cc820c6af9ba47fd8dcea93bcc48accc3e764d908ea6d7"
+        }
+      }
+    }
+  }
+}

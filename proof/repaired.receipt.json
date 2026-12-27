@@ -1,0 +1,120 @@
+{
+  "version": "knolo-receipt-bundle-v1",
+  "type": "openclaw-knolo-query-v1",
+  "pack": {
+    "byteSha256": "736a02c462a6ea8cad901a1fbe94ee14e4708d98a55836bcd9eb1690e6713c11",
+    "stateRoot": "sha256-0dd204af4d2ae21941cc820c6af9ba47fd8dcea93bcc48accc3e764d908ea6d7"
+  },
+  "principal": "box:reader",
+  "policy": {
+    "version": 1,
+    "default": "deny",
+    "rules": [
+      {
+        "effect": "allow",
+        "action": "query",
+        "principal": "box:reader",
+        "kind": "chunk"
+      },
+      {
+        "effect": "allow",
+        "action": "read",
+        "principal": "box:reader",
+        "kind": "chunk"
+      }
+    ]
+  },
+  "redacted": {
+    "caller": true
+  },
+  "receipt": {
+    "version": "openclaw-knolo-query-v1",
+    "receiptId": "qr_e311bb2037aa454d91b1642c",
+    "createdAt": "2026-12-27T09:48:09.978Z",
+    "imageId": "sqlite",
+    "byteSha256": "736a02c462a6ea8cad901a1fbe94ee14e4708d98a55836bcd9eb1690e6713c11",
+    "stateRoot": "sha256-0dd204af4d2ae21941cc820c6af9ba47fd8dcea93bcc48accc3e764d908ea6d7",
+    "query": "Can a child inserted before its parent be repaired in time for a clean import?",
+    "match": "partial",
+    "hitCount": 1,
+    "durationMs": 5,
+    "queryResult": {
+      "version": 1,
+      "stateRoot": "sha256-0dd204af4d2ae21941cc820c6af9ba47fd8dcea93bcc48accc3e764d908ea6d7",
+      "plan": {
+        "version": 1,
+        "source": "knowledge-image-v5",
+        "kind": "chunk",
+        "filters": [],
+        "search": null,
+        "limit": 1,
+        "textQuery": {
+          "mode": "partial",
+          "terms": [
+            {
+              "text": "child",
+              "phrase": false
+            },
+            {
+              "text": "inserted",
+              "phrase": false
+            },
+            {
+              "text": "parent",
+              "phrase": false
+            },
+            {
+              "text": "repaired",
+              "phrase": false
+            },
+            {
+              "text": "time",
+              "phrase": false
+            },
+            {
+              "text": "clean",
+              "phrase": false
+            },
+            {
+              "text": "import?",
+              "phrase": false
+            }
+          ],
+          "rank": "relevance"
+        }
+      },
+      "planRoot": "sha256-d5b512b46051df85244d3ee20a49364b9fa2b4f5a63934d2306a9969aba81128",
+      "hits": [
+        {
+          "objectId": "sha256-23398a0eeef23484c141c10305a95e64a08874b01a92d05403fc29b8261d0845",
+          "kind": "chunk"
+        }
+      ],
+      "resultRoot": "sha256-a03929ab54c9a97aa3ba418d474f83d0978a0f6c850fc65e8edf4f826c6f123f"
+    },
+    "authorization": {
+      "version": 1,
+      "stateRoot": "sha256-0dd204af4d2ae21941cc820c6af9ba47fd8dcea93bcc48accc3e764d908ea6d7",
+      "policyRoot": "sha256-f8a22a5f1cc3700af15056343ba8372c80927fe5c618bd69a9ffeb46608df336",
+      "planRoot": "sha256-d5b512b46051df85244d3ee20a49364b9fa2b4f5a63934d2306a9969aba81128",
+      "principal": "box:reader",
+      "action": "query",
+      "decision": "allow",
+      "allowedHits": [
+        {
+          "objectId": "sha256-23398a0eeef23484c141c10305a95e64a08874b01a92d05403fc29b8261d0845",
+          "kind": "chunk"
+        }
+      ],
+      "deniedHits": [],
+      "authorizationRoot": "sha256-d502b6ddafc4a30c95f36eeae84052a251de716a4ea0092664d6c467c07d6124"
+    },
+    "returned": [
+      {
+        "objectId": "sha256-23398a0eeef23484c141c10305a95e64a08874b01a92d05403fc29b8261d0845",
+        "start": 0,
+        "end": 893
+      }
+    ]
+  }
+}

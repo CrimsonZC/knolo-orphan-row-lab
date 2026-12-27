@@ -1,0 +1,112 @@
+{
+  "version": "knolo-receipt-bundle-v1",
+  "type": "openclaw-knolo-query-v1",
+  "pack": {
+    "byteSha256": "736a02c462a6ea8cad901a1fbe94ee14e4708d98a55836bcd9eb1690e6713c11",
+    "stateRoot": "sha256-0dd204af4d2ae21941cc820c6af9ba47fd8dcea93bcc48accc3e764d908ea6d7"
+  },
+  "principal": "box:reader",
+  "policy": {
+    "version": 1,
+    "default": "deny",
+    "rules": [
+      {
+        "effect": "allow",
+        "action": "query",
+        "principal": "box:reader",
+        "kind": "chunk"
+      },
+      {
+        "effect": "allow",
+        "action": "read",
+        "principal": "box:reader",
+        "kind": "chunk"
+      }
+    ]
+  },
+  "redacted": {
+    "caller": true
+  },
+  "receipt": {
+    "version": "openclaw-knolo-query-v1",
+    "receiptId": "qr_0473c104cb7540238f66109f",
+    "createdAt": "2026-12-27T09:48:09.965Z",
+    "imageId": "sqlite",
+    "byteSha256": "736a02c462a6ea8cad901a1fbe94ee14e4708d98a55836bcd9eb1690e6713c11",
+    "stateRoot": "sha256-0dd204af4d2ae21941cc820c6af9ba47fd8dcea93bcc48accc3e764d908ea6d7",
+    "query": "What should an importer do about a deferred constraint rejection at commit?",
+    "match": "partial",
+    "hitCount": 1,
+    "durationMs": 4,
+    "queryResult": {
+      "version": 1,
+      "stateRoot": "sha256-0dd204af4d2ae21941cc820c6af9ba47fd8dcea93bcc48accc3e764d908ea6d7",
+      "plan": {
+        "version": 1,
+        "source": "knowledge-image-v5",
+        "kind": "chunk",
+        "filters": [],
+        "search": null,
+        "limit": 1,
+        "textQuery": {
+          "mode": "partial",
+          "terms": [
+            {
+              "text": "importer",
+              "phrase": false
+            },
+            {
+              "text": "deferred",
+              "phrase": false
+            },
+            {
+              "text": "constraint",
+              "phrase": false
+            },
+            {
+              "text": "rejection",
+              "phrase": false
+            },
+            {
+              "text": "commit?",
+              "phrase": false
+            }
+          ],
+          "rank": "relevance"
+        }
+      },
+      "planRoot": "sha256-f27eaf5e9f623749aeb13d93d222f6fbfc7169e41393294bcf9f634977c9e417",
+      "hits": [
+        {
+          "objectId": "sha256-ff97cf994a1b6276b7f08f96abbcbdbf21338a64dabc072e582c3e911589d015",
+          "kind": "chunk"
+        }
+      ],
+      "resultRoot": "sha256-293706af7e82e7c4e590bc4790c7fb3a409d53ac9027529bbfcea5ceaf6cd87e"
+    },
+    "authorization": {
+      "version": 1,
+      "stateRoot": "sha256-0dd204af4d2ae21941cc820c6af9ba47fd8dcea93bcc48accc3e764d908ea6d7",
+      "policyRoot": "sha256-f8a22a5f1cc3700af15056343ba8372c80927fe5c618bd69a9ffeb46608df336",
+      "planRoot": "sha256-f27eaf5e9f623749aeb13d93d222f6fbfc7169e41393294bcf9f634977c9e417",
+      "principal": "box:reader",
+      "action": "query",
+      "decision": "allow",
+      "allowedHits": [
+        {
+          "objectId": "sha256-ff97cf994a1b6276b7f08f96abbcbdbf21338a64dabc072e582c3e911589d015",
+          "kind": "chunk"
+        }
+      ],
+      "deniedHits": [],
+      "authorizationRoot": "sha256-70156b9da394ba3ad692895923e6972258021b010a2a4daa39c76709078cbe0d"
+    },
+    "returned": [
+      {
+        "objectId": "sha256-ff97cf994a1b6276b7f08f96abbcbdbf21338a64dabc072e582c3e911589d015",
+        "start": 0,
+        "end": 874
+      }
+    ]
+  }
+}

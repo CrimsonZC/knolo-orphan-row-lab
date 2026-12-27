@@ -1,0 +1,4 @@
+node_modules/
+.replay-*/
+.trial-*/
+*.log
